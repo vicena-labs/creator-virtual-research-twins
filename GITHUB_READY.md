@@ -1,6 +1,6 @@
 # GitHub publication handoff
 
-This repository is locally committed on branch `main` at release `0.1.0`.
+This repository is locally committed on branch `main` at release `0.2.0`.
 
 The current Vicena Science Computer session did not expose an authenticated GitHub CLI or an existing remote URL, so no push was attempted and no repository ownership is implied.
 
