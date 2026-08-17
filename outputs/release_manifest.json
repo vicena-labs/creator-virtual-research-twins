@@ -1,0 +1,52 @@
+{
+  "release_version": "0.2.0",
+  "veritasium": {
+    "baseline": {
+      "n_studies": 200000,
+      "n_published": 24686,
+      "publication_rate": 0.12343,
+      "simulated_fdr": 0.3615004455966945,
+      "simulated_ppv": 0.6384995544033055,
+      "simulated_replication_rate": 0.530786680709714,
+      "analytical_fdr": 0.36,
+      "analytical_ppv": 0.64,
+      "analytical_replication_rate": 0.53
+    },
+    "multiple_testing_check": {
+      "prior_true": 0.1,
+      "alpha": 0.05,
+      "power": 0.8,
+      "hypotheses_per_program": 10,
+      "program_publication_rate": 0.44853176649096715,
+      "program_false_publication_rate": 0.8216402806296861,
+      "program_true_publication_rate": 0.17835971937031392,
+      "expected_true_significant": 0.08000000000000002,
+      "expected_null_significant": 0.495,
+      "expected_total_significant": 0.5750000000000001,
+      "n_programs": 200000,
+      "simulated_program_publication_rate": 0.44927,
+      "simulated_program_false_publication_rate": 0.8188171923342311
+    },
+    "files": [
+      "veritasium_reliability_sweep.csv",
+      "veritasium_multiple_testing_sweep.csv",
+      "veritasium_reliability_explorer.png"
+    ]
+  },
+  "nilered": {
+    "well_mixed": {
+      "peak_count": 14,
+      "mean_period": 10.534615384615384,
+      "period_std": 0.004985185152624235
+    },
+    "spatial": {
+      "solver_success": true,
+      "max_spatial_std": 0.21417393232341464,
+      "final_spatial_std": 5.52608970990732e-06
+    },
+    "files": [
+      "nilered_oregonator_spatial.csv",
+      "nilered_oregonator_spatial.png"
+    ]
+  }
+}

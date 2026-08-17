@@ -2,27 +2,43 @@
 
 **Source:** [Is Most Published Research Wrong?](https://www.youtube.com/watch?v=42QuXLucH3Q)
 
-## Value to the creator
+## Why this deserves creator time
 
-This is not a generic AI advertisement. It is a compact reproducibility companion that lets viewers change the prior probability of a true hypothesis, alpha, and power, then inspect the effect on published false-discovery and replication rates.
+The first release showed that prior plausibility, power, and significance-only
+selection change the reliability of published findings. Release 0.2 adds a
+second layer that is easy to challenge on camera: **what happens when one focal
+claim is surrounded by additional null search degrees of freedom?**
 
-The package adds:
+The creator does not need to rebuild the analysis. The reproducible release
+already contains the equations, Monte Carlo checks, CSV sweeps, tests, and a
+single-command output generator.
 
-- an analytical derivation beside Monte Carlo output;
-- deterministic seeds and unit tests;
-- a sensitivity curve instead of one headline number;
-- an explicit warning that the assumed model is not a measurement of all science;
-- a clean path to extend the model with multiple testing, heterogeneity, or preregistration.
+## Included analyses
 
-## Result under the included baseline
+- analytical PPV/FDR/replication calculation for one hypothesis;
+- Monte Carlo validation with deterministic seeds;
+- sensitivity curve over prior plausibility;
+- program-level selection model with one focal claim plus additional null tests;
+- analytical-versus-Monte-Carlo check for the multiple-testing extension;
+- explicit definitions separating individual-result FDR from false-only
+  published-program rate.
+
+## Included baseline outputs
 
 With alpha = 0.05 and power = 0.80:
 
-- prior true rate 10%: analytical FDR 36.0%, replication probability 53.0%;
-- prior true rate 1%: analytical FDR 86.1%, replication probability 15.4%.
+- prior true rate 10%, one hypothesis: analytical FDR **36.0%** and replication
+  probability **53.0%**;
+- prior true rate 10%, one focal claim plus 9 null search degrees of freedom:
+  false-only published-program rate **82.2%** and program publication rate
+  **44.9%**; Monte Carlo gives **81.9%** and **44.9%** respectively.
 
-These are model outputs under stated assumptions, not claims about the video’s data.
+These are model outputs under stated assumptions, not claims about the video or
+about the prevalence of false findings in science.
 
-## Suggested collaboration
+## The useful next experiment
 
-Invite the creator or producer to choose a parameterization or critique the assumptions. A useful follow-up could compare a simple base-rate model with one including multiple testing and study heterogeneity.
+Let the creator choose the prior, power, alpha, and number of search degrees of
+freedom—or reject the model and specify a better one. A next release can add
+researcher heterogeneity, selective reporting, preregistration, or a direct
+comparison of correction strategies.
