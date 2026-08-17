@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If this repository is useful, please cite the repository and the underlying scientific model sources listed in docs/SOURCES.md."
+title: "Creator Virtual Research Twins"
+type: software
+version: 0.1.0
+date-released: 2026-08-17
+authors:
+  - name: Vicena
+url: https://github.com/PLACEHOLDER/creator-virtual-research-twins
+license: 0BSD
